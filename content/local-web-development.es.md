@@ -8,7 +8,7 @@ authors: ["alesanchezr"]
 
 Como desarrollador, trabajarás en varios proyectos de codificación simultáneamente; puede convertirse rápidamente en un desorden si no te organizas. **No seas la persona que tiene que esperar hasta perder el código del proyecto para aprender la lección.** Un flujo de trabajo y configuración bien estructurados te ayudarán a:
 
-- Nunca perder tu código de proyecto (sucede mucho).
+- Nunca perder el código de tu proyecto (sucede mucho).
 - Reducir el tiempo dedicado a la configuración.
 - Cambiar fácilmente entre proyectos.
 - Asegurar que tus proyectos sean portátiles y fáciles de compartir o mover.
